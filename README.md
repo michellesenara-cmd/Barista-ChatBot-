@@ -26,13 +26,13 @@ The chatbot aims to improve the customer experience by making coffee-related inf
 
 ## 🛠️ Technologies Used
 
-- [Add your programming language]
-- [Add your framework or library]
-- [Add your database, if applicable]
+Python: Main programming language used to develop the chatbot.
+Tkinter: Python's standard GUI library used to create the graphical user interface.
+OOP (Object-Oriented Programming): Used to organize and structure the application (if implemented).
+
 
 ## 📂 Project Structure
 
-```text
 Barista-Chatbot/
 │
 ├── main.py
@@ -44,31 +44,24 @@ Barista-Chatbot/
 │
 └── modules/
     └── chatbot.py
-```
 
 *Note: Update the folder structure according to your actual project.*
 
 ## 🚀 Installation and Setup
 
-1. Clone the repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Navigate to the project directory:
+1. Navigate to the project directory:
 
    ```bash
    cd Barista-Chatbot
    ```
 
-3. Install the required dependencies:
+2. Install the required dependencies:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-4. Run the application:
+3. Run the application:
 
    ```bash
    python main.py
