@@ -27,11 +27,15 @@ The chatbot aims to improve the customer experience by making coffee-related inf
 ## 🛠️ Technologies Used
 
 Python: Main programming language used to develop the chatbot.
+
 Tkinter: Python's standard GUI library used to create the graphical user interface.
+
 OOP (Object-Oriented Programming): Used to organize and structure the application (if implemented).
 
 
 ## 📂 Project Structure
+
+ ```bash
 
 Barista-Chatbot/
 │
@@ -44,6 +48,7 @@ Barista-Chatbot/
 │
 └── modules/
     └── chatbot.py
+ ```bash
 
 *Note: Update the folder structure according to your actual project.*
 
