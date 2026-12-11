@@ -48,9 +48,7 @@ Barista-Chatbot/
 │
 └── modules/
     └── chatbot.py
- ```bash
 
-*Note: Update the folder structure according to your actual project.*
 
 ## 🚀 Installation and Setup
 
